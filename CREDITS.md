@@ -130,6 +130,12 @@ which the games' tables tie to the class, character and job names. Only these fr
 Pixel Remaster (PC) Final Fantasy's own UI icon files, for the party windows. `scripts/extract-pr-status-icons.py` redoes
 the cut from an installed copy.
 
+`sprites/ff<n>/pr/ko/<name>.png` (30x17) and `sprites/ff<n>/pr/weak/<name>.png` (26x23), named as the `jobs` pictures,
+are the same characters' knocked-out ("Down_00") and kneeling low-HP ("Dying_00") frames from those character files, each
+pose cut with one box for all three games so they line up. `sprites/ff-items/<type>.png` (12x12, greyscale as the game
+keeps them; it tints them) are the 42 item-type icons of the Pixel Remasters' shared UI icon atlas, named from the games'
+own icon tag table (`sword` = `<IC_SRD>`, `potion` = `<IC_DRAG>` ...). `scripts/extract-pr-ko-icons.py` redoes both cuts.
+
 ## Pikachu's reactions
 
 `sprites/pikachu.png` (two 40x40 frames for each of the 18 ways your Pokémon Yellow starter reacts when you talk to it,
